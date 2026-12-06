@@ -1,8 +1,8 @@
 ## Hi, I'm Amadej
 
-Computer science student at the Faculty of Computer and Information Science, University of Ljubljana, and president of the student organization [FRIKI](https://friki.si).
+Computer science student at the University of Ljubljana. I build working applications with AI agents (Claude Code), from a Chrome extension and a paper-trading bot to a game in Unity. I define what the solution has to do, break the work into steps and check the result. My own programming (Java, C, C++) is at coursework level.
 
-I build things with AI agents. I don't write code by hand: I break the problem down, define what the solution has to do, direct the work through an agent (mostly Claude Code) and check the result. My own programming (Java, C, C++) is at coursework level.
+I spent five years in hospitality, working my way up to operations coordinator and learning business processes from ordering to the till. I'm president of the student organization [FRIKI](https://friki.si) and a delegate in the Student Assembly of ŠOU v Ljubljani.
 
 ### Projects
 
